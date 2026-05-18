@@ -1,0 +1,91 @@
+# =========================================================================
+# AgroSense Git Ignore Configurations
+# =========================================================================
+
+# 1. Dependency Directories
+# -------------------------------------------------------------------------
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# 2. Build & Production Outputs
+# -------------------------------------------------------------------------
+.next/
+out/
+build/
+dist/
+/coverage
+
+# 3. Local Environment & Sensitive Keys (CRITICAL)
+# -------------------------------------------------------------------------
+# Ignore all environment configurations that contain secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+
+# Credentials and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# 4. Firebase Emulator & Hosting Cache
+# -------------------------------------------------------------------------
+.firebase/
+.firebase-cache/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# 5. Genkit AI Caches and Traces
+# -------------------------------------------------------------------------
+.genkit/
+genkit-state.json
+
+# 6. IDEs & Text Editors Configuration
+# -------------------------------------------------------------------------
+# VS Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+
+# WebStorm / IntelliJ IDEA
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+
+# 7. OS Specific Files
+# -------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 8. Logs & Debugging Output
+# -------------------------------------------------------------------------
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+*.log
+
+# 9. TypeScript Compilation Info
+# -------------------------------------------------------------------------
+*.tsbuildinfo
+next-env.d.ts
